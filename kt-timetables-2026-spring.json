@@ -686511,6 +686511,188 @@
         "prev": null,
         "next": null
       }
+    },
+    "LSAout": {
+      "number": null,
+      "type": "LTD_EXP",
+      "name": "LS",
+      "wheelchair": 1,
+      "origin_station": "近鉄名古屋",
+      "destination_station": "賢島",
+      "timetable": [
+        {
+          "station": {
+            "name": "近鉄名古屋",
+            "arrival": null,
+            "depart": "1105",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "伊勢市",
+            "arrival": "1248",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "宇治山田",
+            "arrival": "1251",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "五十鈴川",
+            "arrival": "1254",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鳥羽",
+            "arrival": "1305",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鵜方",
+            "arrival": "1329",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "賢島",
+            "arrival": "1335",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        }
+      ],
+      "trains": {
+        "prev": null,
+        "next": null
+      }
+    },
+    "LSAinb": {
+      "number": null,
+      "type": "LTD_EXP",
+      "name": "LS",
+      "wheelchair": 1,
+      "origin_station": "賢島",
+      "destination_station": "近鉄名古屋",
+      "timetable": [
+        {
+          "station": {
+            "name": "賢島",
+            "arrival": null,
+            "depart": "1635",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鵜方",
+            "arrival": null,
+            "depart": "1641",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鳥羽",
+            "arrival": null,
+            "depart": "1708",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "五十鈴川",
+            "arrival": null,
+            "depart": "1719",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "宇治山田",
+            "arrival": null,
+            "depart": "1723",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "伊勢市",
+            "arrival": null,
+            "depart": "1726",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "近鉄名古屋",
+            "arrival": "1912",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        }
+      ],
+      "trains": {
+        "prev": null,
+        "next": null
+      }
     }
   },
   "B": {
@@ -1341802,6 +1341984,188 @@
           "station": {
             "name": "賢島",
             "arrival": "2249",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        }
+      ],
+      "trains": {
+        "prev": null,
+        "next": null
+      }
+    },
+    "LSBout": {
+      "number": null,
+      "type": "LTD_EXP",
+      "name": "LS",
+      "wheelchair": 1,
+      "origin_station": "近鉄名古屋",
+      "destination_station": "賢島",
+      "timetable": [
+        {
+          "station": {
+            "name": "近鉄名古屋",
+            "arrival": null,
+            "depart": "1105",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "伊勢市",
+            "arrival": "1248",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "宇治山田",
+            "arrival": "1251",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "五十鈴川",
+            "arrival": "1254",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鳥羽",
+            "arrival": "1305",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鵜方",
+            "arrival": "1329",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "賢島",
+            "arrival": "1335",
+            "depart": null,
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        }
+      ],
+      "trains": {
+        "prev": null,
+        "next": null
+      }
+    },
+    "LSBinb": {
+      "number": null,
+      "type": "LTD_EXP",
+      "name": "LS",
+      "wheelchair": 1,
+      "origin_station": "賢島",
+      "destination_station": "近鉄名古屋",
+      "timetable": [
+        {
+          "station": {
+            "name": "賢島",
+            "arrival": null,
+            "depart": "1635",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鵜方",
+            "arrival": null,
+            "depart": "1641",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "鳥羽",
+            "arrival": null,
+            "depart": "1708",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "五十鈴川",
+            "arrival": null,
+            "depart": "1719",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "宇治山田",
+            "arrival": null,
+            "depart": "1723",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "伊勢市",
+            "arrival": null,
+            "depart": "1726",
+            "connect": {
+              "station": null,
+              "train": null
+            }
+          }
+        },
+        {
+          "station": {
+            "name": "近鉄名古屋",
+            "arrival": "1908",
             "depart": null,
             "connect": {
               "station": null,
